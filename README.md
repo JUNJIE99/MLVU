@@ -103,6 +103,8 @@ Our evaluation of 20 popular MLLMs, including GPT-4o, reveals significant challe
 This table is sorted by M-AVG in descending order. * means the proprietary models.
 |            | Input  | Size |  TR   |  AR   |  NQA  |  ER   |  PQA  |  SQA  |  AO   |  AC   |  TQA  | M-AVG |  SSC  |  VS   | G-Avg |
 |------------|--------|------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
+| [PMM-DeepSeek](https://github.com/Shadow-Weave/PMM) | 1 fps | -- | 90.1 | 56.4 | 86.7 | 69.8 | 78.0 | 63.9 | 91.4 | 50.0 | 67.4 | **72.6** | -- | -- | -- |
+| [PMM-9B](https://github.com/Shadow-Weave/PMM) | 1 fps | 9B | 84.6 | 56.4 | 85.0 | 71.7 | 76.0 | 55.6 | 85.7 | 28.3 | 74.4 | **68.6** | -- | -- | -- |
 | [AdaReTaKe](https://github.com/SCZwangxiao/video-FlexReduc)     | <=1024 frm | 72B | 89.0  | 59.0  | 76.7  | 75.5  | 76.0  | 61.1  | 62.9  | 33.3  | 62.8  | 66.3  | 5.63  | 3.18  | 4.41 |
 | [FlexSelect](https://github.com/yunzhuzhang0918/flexselect)     | <=1024 frm | 72B | 86.8  | 59.0  | 70.0  | 75.5  | 76.0  | 58.3  | 64.3  | 36.7  | 67.4  | 66.0  | 5.93  | 3.83  | 4.88 |
 | [Aria](https://rhymes.ai/blog-details/aria-first-open-multimodal-native-moe-model)     | 256 frm | 25B | 86.8  | 64.1  | 75.0  | 56.6  | 66.0  | 58.3  | 48.6  | 25.0  | 46.5  | 58.5  | --  | --  | -- |
